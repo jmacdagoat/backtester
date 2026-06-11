@@ -1,0 +1,4 @@
+strategy,years,start_year,end_year,cagr,avg_annual,volatility,sharpe,max_drawdown,win_rate,final_value,best_year,worst_year
+EBITDA/EV_Top50,16,2010,2025,0.207,0.2178,0.1703,1.2789,-0.0514,0.9375,20.28,2021 (+56.5%),2018 (-5.1%)
+TrendingValue_Top25,15,2011,2025,0.2351,0.2585,0.2606,0.9921,-0.0995,0.8667,23.74,2021 (+92.1%),2018 (-9.9%)
+TrendingValue_Top50,15,2011,2025,0.208,0.225,0.2169,1.0373,-0.1174,0.8667,17.01,2021 (+77.0%),2018 (-11.7%)

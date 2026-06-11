@@ -1,0 +1,26 @@
+Strategy,CAGR,Ann. Sharpe,Max Drawdown,Win Rate,Final Value (1$ → $X),Years
+TinyTitans,0.2779,0.7323,-0.0784,0.6667,2.09,3
+PS_AllStocks,0.2201,0.9079,-0.0608,0.75,2.22,4
+TrendingValue,0.2028,1.0959,-0.0074,0.6667,1.74,3
+CornerstoneGrowth,0.201,0.7241,-0.1137,0.6667,1.73,3
+PS_LargeStocks,0.1515,1.1123,-0.0386,0.75,1.76,4
+PE_LargeStocks,0.1414,0.7041,-0.1563,0.75,1.7,4
+VC1_LargeStocks,0.1333,0.7735,-0.1218,0.75,1.65,4
+VC2_LargeStocks,0.1312,0.7613,-0.1256,0.75,1.64,4
+UnitedCornerstone,0.1054,0.4229,-0.2475,0.6667,1.35,3
+DivYield_LargeStocks,0.099,0.6714,-0.1137,0.75,1.46,4
+VC2_AllStocks,0.0963,0.442,-0.2711,0.75,1.44,4
+MarketLeaders,0.0949,0.5119,-0.2112,0.75,1.44,4
+PE_AllStocks,0.0813,0.4124,-0.2424,0.75,1.37,4
+HighROE_Large,0.0718,0.4535,-0.1855,0.75,1.32,4
+Momentum_AllStocks,0.071,0.3602,-0.2078,0.6667,1.23,3
+VC1_AllStocks,0.0705,0.3416,-0.3859,0.75,1.31,4
+DivYield_AllStocks,0.0687,0.498,-0.1108,0.75,1.3,4
+PB_LargeStocks,0.0436,0.2778,-0.2855,0.75,1.19,4
+PB_AllStocks,0.0187,0.1939,-0.3854,0.75,1.08,4
+CornerstoneValue,0.0111,0.1733,-0.3994,0.75,1.04,4
+Momentum_Large,0.0099,0.1446,-0.3092,0.6667,1.03,3
+DeepValue_PE_1pct,0.0094,0.1588,-0.3524,0.5,1.04,4
+HighROE_AllStocks,-0.0216,0.0338,-0.3687,0.5,0.92,4
+EV_EBITDA_AllStocks,,,,,,0
+EV_EBITDA_Large,,,,,,0

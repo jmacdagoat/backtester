@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip show *)",
+      "Bash(pip3 list *)",
+      "Bash(pip3 install *)",
+      "Bash(python3 -c ' *)",
+      "Bash(python3 main.py --list)",
+      "Bash(mkdir -p /Users/johnmacke/.claude/projects/-Users-johnmacke-ai-trader-backtester/memory)",
+      "Bash(python3 -c \"import simfin\")",
+      "Bash(/Library/Developer/CommandLineTools/usr/bin/python3 -c \"import simfin; print\\('found at CommandLineTools python'\\)\")",
+      "Bash(python3 -m pip show simfin)",
+      "Bash(/usr/bin/python3 -m pip install simfin vectorbt)",
+      "Bash(python3 -m venv venv)",
+      "Bash(venv/bin/pip install *)",
+      "Bash(chmod +x /Users/johnmacke/ai_trader/backtester/main.py)",
+      "Bash(/Users/johnmacke/ai_trader/backtester/main.py --list)",
+      "Bash(/usr/bin/python3 main.py --strategies PE_AllStocks --verbose)",
+      "Bash(chmod +x /Users/johnmacke/ai_trader/backtester/strategy_ebitda_ev.py)",
+      "Bash(/usr/bin/python3 strategy_ebitda_ev.py --no-plot)",
+      "Bash(/usr/bin/python3 strategy_ebitda_ev.py --ytd --no-plot)",
+      "Bash(rm /Users/johnmacke/ai_trader/backtester/data/simfin/*.csv && echo \"Cleared old cache\")",
+      "Bash(rm -rf .git)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}

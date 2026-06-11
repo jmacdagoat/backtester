@@ -1,0 +1,8 @@
+streamlit
+plotly
+pandas
+numpy
+yfinance
+simfin
+requests
+pyarrow
